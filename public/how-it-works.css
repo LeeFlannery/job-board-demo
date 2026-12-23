@@ -11,8 +11,8 @@
 .doc .flow li{position:relative;margin:0;background:var(--card);border:1px solid var(--soft);border-radius:10px;padding:12px;font-size:15px;line-height:1.35}
 .flow b{display:block;font-size:16px;margin-bottom:4px}
 .doc .flow .hot{background:var(--tint);border-color:var(--main)}
-.flow li+li::before{content:"";position:absolute;left:-20px;top:50%;width:9px;height:9px;margin-top:-5px;border:solid var(--main);border-width:3px 3px 0 0;transform:rotate(45deg)}
-.doc section>.status{background:var(--sun);color:var(--sunink);border-radius:8px;padding:8px 14px;width:fit-content}
+.flow li+li::before{content:"";position:absolute;left:-20px;top:50%;width:9px;height:9px;margin-top:-5px;border:solid var(--link);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.doc section>.status{background:var(--tint);border-radius:8px;padding:8px 14px;width:fit-content}
 .doc .callout{background:var(--tint);border:2px solid var(--main);border-radius:10px;padding:20px 22px}
 .scroll{overflow-x:auto;margin-top:16px}
 table{border-collapse:collapse;width:100%;font-size:15px}
