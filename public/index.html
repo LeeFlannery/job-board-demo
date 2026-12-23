@@ -12,11 +12,13 @@
 <script src="app.js" defer></script>
 </head>
 <body>
-<p class="notice">Demo. The person, employers and jobs are all invented. <span id="saved" role="status"></span> <button id="reset" type="button" hidden>Start over</button></p>
 <header class="wrap">
+  <aside class="about" aria-label="About this demo">
+    <p>This is a demo of one type of job board I make for freelance clients. The data is invented. This one is a mock, but real ones exist.</p>
+    <a class="main" href="how-it-works.html">This is how the real one is built.</a>
+  </aside>
   <h1>Juno's job board</h1>
   <p class="lede">Juno illustrates, teaches a class on Tuesdays and Fridays, and wants part-time work that fits around it.</p>
-  <p class="more"><a class="link" href="how-it-works.html">How the real one works</a></p>
 </header>
 <main class="wrap">
   <section class="brief" id="brief" aria-label="Daily brief"></section>
@@ -24,6 +26,7 @@
   <div class="filters" id="filters">
     <input id="q" type="search" placeholder="Search employer or role" aria-label="Search employer or role">
   </div>
+  <p class="saved"><span id="saved" role="status"></span> <button id="reset" type="button" hidden>Start over</button></p>
   <p class="count" id="count" tabindex="-1" role="status"></p>
   <div class="cards" id="cards"></div>
   <noscript><p>This demo needs JavaScript to show the jobs.</p></noscript>
