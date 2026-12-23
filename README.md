@@ -55,4 +55,5 @@ Render deploys each push to `main`.
   demo never looks old.
 - `public/how-it-works.html`: how the real board works, also printed to
   `how-it-works.pdf`. Print it again after an edit.
-- `public/fonts/`: Bricolage Grotesque, under the SIL Open Font License
+- `public/fonts/`: Shantell Sans for headings and Atkinson Hyperlegible Next for
+  text, both under the SIL Open Font License
