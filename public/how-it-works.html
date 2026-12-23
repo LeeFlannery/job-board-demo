@@ -14,7 +14,8 @@
 <nav class="wrap back" aria-label="Site"><a class="link" href="./">Open the demo board</a><a class="link" href="how-it-works.pdf">Download as PDF</a></nav>
 <header class="wrap">
   <h1>How the job board works</h1>
-  <p class="lede">This is one type of job board I make for freelance clients. The real one is a private web page backed by Google Sheets. Claude finds the jobs and scores them against the client's rules.</p>
+  <p class="lede problem">Freelancers lose hours digging through job sites. This board does the digging every morning and says what to apply to first.</p>
+  <p class="lede">It's one type of job board I make for freelance clients. The real one is a private web page backed by Google Sheets, and Claude scores each job against the client's rules.</p>
 </header>
 <main class="wrap">
 
@@ -29,7 +30,20 @@
   <li><b>Database</b>Holds changes until the next morning</li>
 </ol>
 <p>When the client updates a job, the page saves the change right away in its own small database. That database is online with the page, so changes show up on any device. The next morning, Claude copies them into the sheet.</p>
-<h3>Why Google Sheets</h3>
+</section>
+
+<section>
+<h2>What happens each day</h2>
+<ol>
+<li><b>Early morning:</b> Claude copies yesterday's changes into the sheet, searches the job sites and adds the few jobs worth a look.</li>
+<li><b>Then the brief:</b> Claude writes a short note for the top of the board that says what to apply to first, what's closing soon and what it skipped.</li>
+<li><b>During the day:</b> the client marks jobs as applied or declined and adds notes. The board shows each change right away.</li>
+</ol>
+<p>The page can read the sheet but not write to it, which is why changes wait in the database. Any of them can be undone until Claude copies them over.</p>
+</section>
+
+<section>
+<h2>Why Google Sheets</h2>
 <p>So non-technical clients have access to their data in a way they understand and can control. If the board went away, they would still have every job.</p>
 <p>More sophisticated “databases” are possible, as are less sophisticated ones (Markdown files), as needed to fit the client.</p>
 </section>
@@ -52,16 +66,6 @@
 </section>
 
 <section>
-<h2>What happens each day</h2>
-<ol>
-<li><b>Early morning:</b> Claude copies yesterday's changes into the sheet, searches the job sites and adds the few jobs worth a look.</li>
-<li><b>Then the brief:</b> Claude writes a short note for the top of the board that says what to apply to first, what's closing soon and what it skipped.</li>
-<li><b>During the day:</b> the client marks jobs as applied or declined and adds notes. The board shows each change right away.</li>
-</ol>
-<p>The page can read the sheet but not write to it, which is why changes wait in the database. Any of them can be undone until Claude copies them over.</p>
-</section>
-
-<section>
 <h2>If something breaks</h2>
 <ul>
 <li><b>The sheet won't load.</b> The board shows its last saved copy, with the date.</li>
@@ -71,7 +75,7 @@
 </section>
 
 <section>
-<h2>Are the scores right?</h2>
+<h2>Checking the scores</h2>
 <p>We can score that. Evals, scoring against user scores, user feedback: all of these are levels of sophistication that can be added per client as needed.</p>
 </section>
 

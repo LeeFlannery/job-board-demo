@@ -1,10 +1,10 @@
 .doc .wrap{max-width:900px}
 .doc main{padding-bottom:56px}
 .back{display:flex;flex-wrap:wrap;gap:6px 24px;padding-top:20px!important}
+.problem{color:var(--ink);font-size:22px;font-weight:600;line-height:1.4}
 .doc section{margin-top:44px}
 .doc section>p,.doc section>ul,.doc section>ol:not(.flow){max-width:70ch;margin-top:12px}
 .doc h2{font-size:28px}
-.doc h3{font-size:19px;margin-top:24px}
 .doc ul,.doc ol:not(.flow){padding-left:22px}
 .doc li+li{margin-top:8px}
 .flow{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(5,1fr);gap:26px}
@@ -30,11 +30,11 @@ body{font-size:10pt;line-height:1.45}
 .doc .wrap{max-width:none;padding-left:0;padding-right:0}
 .back{display:none}
 header{padding-top:0!important}
-h1{font-size:30pt}.lede{font-size:13pt}
-.doc h2{font-size:17pt}.doc h3{font-size:12.5pt;margin-top:14pt}
+h1{font-size:30pt}.lede{font-size:12pt}.problem{font-size:14pt}
+.doc h2{font-size:17pt}
 .doc section{margin-top:16pt}
 .doc table th,.doc table td{padding-top:4.5pt;padding-bottom:4.5pt}
-h2,h3{break-after:avoid}
+h2{break-after:avoid}
 .doc .callout{padding:10pt 14pt}
 tr,.status,.callout,.flow,li{break-inside:avoid}
 table,.doc .flow li{font-size:9pt}
