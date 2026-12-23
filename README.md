@@ -14,9 +14,10 @@ mock, but real ones exist.
 
 ## The real board and this demo
 
-The real board is a web page backed by Google Sheets, so the client always has
-their full data. Each morning Claude searches job sites, scores each job yes,
-check or no against the client's rules, and writes the brief.
+The real board is a web page backed by Google Sheets, so non-technical
+clients can understand and control their own data. Each morning Claude searches
+job sites, scores each job yes, check or no against the client's rules, and
+writes the brief.
 
 This demo is the board alone: a static site with no AI, server or database.
 
