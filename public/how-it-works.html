@@ -14,7 +14,7 @@
 <nav class="wrap back" aria-label="Site"><a class="link" href="./">Open the demo board</a><a class="link" href="how-it-works.pdf">Download as PDF</a></nav>
 <header class="wrap">
   <h1>How the job board works</h1>
-  <p class="lede">The real job board is a private web page backed by Google Sheets. Claude finds the jobs and scores them. It was built for one job seeker.</p>
+  <p class="lede">This is one type of job board I make for freelance clients. The real one is a private web page backed by Google Sheets. Claude finds the jobs and scores them against the client's rules.</p>
 </header>
 <main class="wrap">
 
@@ -28,21 +28,21 @@
   <li class="hot"><b>Web page</b>Shows the sheet as a board of cards</li>
   <li><b>Database</b>Holds changes until the next morning</li>
 </ol>
-<p>When the job seeker updates a job, the page saves the change right away in its own small database. That database is online with the page, so changes show up on any device. The next morning, Claude copies them into the sheet.</p>
+<p>When the client updates a job, the page saves the change right away in its own small database. That database is online with the page, so changes show up on any device. The next morning, Claude copies them into the sheet.</p>
 <h3>Why Google Sheets</h3>
-<p>So the job seeker always has their full data. They can open the sheet, sort it, edit it or download it without the board. If the board went away, they would still have every job.</p>
+<p>So the client always has their full data. They can open the sheet, sort it, edit it or download it without the board. If the board went away, they would still have every job.</p>
 </section>
 
 <section>
 <h2>How a job is scored</h2>
-<p>Claude reads each posting and compares it with the job seeker's rules, such as the hours they can work and the kind of work they want. Every job gets one of three scores:</p>
+<p>Claude reads each posting and compares it with the client's rules, such as the hours they can work and the kind of work they want. Every job gets one of three scores:</p>
 <div class="scroll"><table>
 <tbody>
 <tr><th><span class="tag f-yes">Yes</span></th><td>It fits the rules as posted.</td></tr>
 <tr><th><span class="tag">Check</span></th><td>It might fit, but something is missing, usually the hours. The card says what to ask.</td></tr>
 <tr><th><span class="tag f-no">No</span></th><td>It breaks a rule.</td></tr>
 </tbody></table></div>
-<p>Each card also gives the reason for its score and one next step. The job seeker can change any score they disagree with.</p>
+<p>Each card also gives the reason for its score and one next step. The client can change any score they disagree with.</p>
 </section>
 
 <section>
@@ -50,7 +50,7 @@
 <ol>
 <li><b>Early morning:</b> Claude copies yesterday's changes into the sheet, searches the job sites and adds the few jobs worth a look.</li>
 <li><b>Then the brief:</b> Claude writes a short note for the top of the board that says what to apply to first, what's closing soon and what it skipped.</li>
-<li><b>During the day:</b> the job seeker marks jobs as applied or declined and adds notes. The board shows each change right away.</li>
+<li><b>During the day:</b> the client marks jobs as applied or declined and adds notes. The board shows each change right away.</li>
 </ol>
 <p>The page can read the sheet but not write to it, which is why changes wait in the database. Any of them can be undone until Claude copies them over.</p>
 </section>
@@ -66,7 +66,7 @@
 
 <section>
 <h2>Are the scores right?</h2>
-<p>Nothing measures that yet. The plan is to take jobs the job seeker has scored themselves, have Claude score them again without seeing the answers, and count the matches. A result would read like “7 of 8 match”. That number is made up to show the idea.</p>
+<p>Nothing measures that yet. The plan is to take jobs the client has scored themselves, have Claude score them again without seeing the answers, and count the matches. A result would read like “7 of 8 match”. That number is made up to show the idea.</p>
 </section>
 
 <section>
@@ -78,7 +78,7 @@
 <tr><th>Web page</th><td>Web service</td></tr>
 <tr><th>Saved changes</th><td>Render Postgres</td></tr>
 <tr><th>Claude's morning work</th><td><a class="link" href="https://render.com/docs/cronjobs">Cron job</a> that calls Claude</td></tr>
-<tr><th>Google Sheet</th><td>Stays in Google Sheets, so the job seeker keeps their data</td></tr>
+<tr><th>Google Sheet</th><td>Stays in Google Sheets, so the client keeps their data</td></tr>
 </tbody></table></div>
 </section>
 </main>

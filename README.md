@@ -1,21 +1,22 @@
 # Juno's job board
 
-A job board for one person. Every job is a card that says why it fits, what to
-ask and what to do next. A brief at the top says what to apply to first.
+A demo of one type of job board I make for freelance clients. Every job is a card
+that says why it fits, what to ask and what to do next. A brief at the top says
+what to apply to first.
 
 **[Open the demo](https://jobboard-render-demo.leeflannery.com)** ·
 [How it works](https://jobboard-render-demo.leeflannery.com/how-it-works.html)
 
 ![The job board, with a daily brief above cards for each job](docs/board.png)
 
-Juno is invented, and so are the employers and the jobs. The board is modeled on
-a private one that a real job seeker uses.
+Juno is invented, and so are the employers and the jobs. This one is a
+mock, but real ones exist.
 
 ## The real board and this demo
 
-The real board is a web page backed by Google Sheets, so its user always has
+The real board is a web page backed by Google Sheets, so the client always has
 their full data. Each morning Claude searches job sites, scores each job yes,
-check or no against that person's rules, and writes the brief.
+check or no against the client's rules, and writes the brief.
 
 This demo is the board alone: a static site with no AI, server or database.
 
