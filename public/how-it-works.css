@@ -17,7 +17,6 @@
 .scroll{overflow-x:auto;margin-top:16px}
 table{border-collapse:collapse;width:100%;font-size:15px}
 .doc table th,.doc table td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-top:1px solid var(--line)}
-thead th{color:var(--soft);font-weight:550;border-top:0!important}
 tbody th{font-weight:650;width:24%}
 .status+h2{margin-top:28px}
 @media(max-width:760px){
