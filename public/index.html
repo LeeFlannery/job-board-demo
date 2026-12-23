@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juno's Job Board (demo)</title>
+<meta name="description" content="A job board for one person, with a daily brief and a reason on every card. Demo with invented data.">
+<link rel="canonical" href="https://jobboard-render-demo.leeflannery.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<p class="notice">Demo. The person, employers and jobs are all invented. <span id="saved" role="status"></span> <button id="reset" type="button" hidden>Start over</button></p>
+<header class="wrap">
+  <h1>Juno's job board</h1>
+  <p class="lede">Juno illustrates, teaches a class on Tuesdays and Fridays, and wants part-time work that fits around it.</p>
+  <p class="more"><a class="link" href="how-it-works.html">How the real one works</a></p>
+</header>
+<main class="wrap">
+  <section class="brief" id="brief" aria-label="Daily brief"></section>
+  <nav class="tabs" id="tabs" aria-label="Status"></nav>
+  <div class="filters" id="filters">
+    <input id="q" type="search" placeholder="Search employer or role" aria-label="Search employer or role">
+  </div>
+  <p class="count" id="count" tabindex="-1" role="status"></p>
+  <div class="cards" id="cards"></div>
+  <noscript><p>This demo needs JavaScript to show the jobs.</p></noscript>
+</main>
+<footer class="wrap">
+  <h2>What this is</h2>
+  <p>A public version of a private tool built for one job seeker. The private one is a web page backed by Google Sheets. Each morning Claude looks for jobs, writes a new brief and copies updates back to the sheet. This demo has no AI: the data is made up and your changes stay in this browser.</p>
+  <p><a class="link" href="how-it-works.html">Read how it works</a></p>
+  <p><b>Fit: yes</b> means the job works with Juno's week as posted. <b>Fit: check</b> means there is still a question to ask, usually about hours.</p>
+</footer>
+</body>
+</html>

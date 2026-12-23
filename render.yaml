@@ -1,0 +1,23 @@
+# Render Blueprint: one static site in its own project, nothing to build.
+projects:
+  - name: Job board
+    environments:
+      - name: Production
+        services:
+          - type: web
+            runtime: static
+            name: job-board-demo
+            buildCommand: echo "Nothing to build"
+            staticPublishPath: ./public
+            domains:
+              - jobboard-render-demo.leeflannery.com
+            headers:
+              - path: /*
+                name: Content-Security-Policy
+                value: "default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+              - path: /*
+                name: X-Content-Type-Options
+                value: nosniff
+              - path: /*
+                name: Referrer-Policy
+                value: no-referrer

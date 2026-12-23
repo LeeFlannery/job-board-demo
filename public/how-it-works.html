@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the job board works</title>
+<meta name="description" content="How the private job board behind this demo works: a web page backed by Google Sheets, with Claude finding and scoring the jobs.">
+<link rel="canonical" href="https://jobboard-render-demo.leeflannery.com/how-it-works.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="how-it-works.css">
+</head>
+<body class="doc">
+<nav class="wrap back" aria-label="Site"><a class="link" href="./">Open the demo board</a><a class="link" href="how-it-works.pdf">Download as PDF</a></nav>
+<header class="wrap">
+  <h1>How the job board works</h1>
+  <p class="lede">The real job board is a private web page backed by Google Sheets. Claude finds the jobs and scores them. It was built for one job seeker.</p>
+</header>
+<main class="wrap">
+
+<section>
+<p class="status"><b>The board on this site is a demo.</b> It has invented jobs and no Google Sheet, database or AI, and your changes stay in your browser. This page describes the real one.</p>
+<h2>The parts</h2>
+<ol class="flow">
+  <li><b>Job sites</b>Listings on job boards and employer pages</li>
+  <li class="hot"><b>Claude</b>Finds and scores jobs each morning</li>
+  <li><b>Google Sheet</b>Holds every job, one per row</li>
+  <li class="hot"><b>Web page</b>Shows the sheet as a board of cards</li>
+  <li><b>Database</b>Holds changes until the next morning</li>
+</ol>
+<p>When the job seeker updates a job, the page saves the change right away in its own small database. That database is online with the page, so changes show up on any device. The next morning, Claude copies them into the sheet.</p>
+<h3>Why Google Sheets</h3>
+<p>So the job seeker always has their full data. They can open the sheet, sort it, edit it or download it without the board. If the board went away, they would still have every job.</p>
+</section>
+
+<section>
+<h2>How a job is scored</h2>
+<p>Claude reads each posting and compares it with the job seeker's rules, such as the hours they can work and the kind of work they want. Every job gets one of three scores:</p>
+<div class="scroll"><table>
+<tbody>
+<tr><th><span class="tag f-yes">Yes</span></th><td>It fits the rules as posted.</td></tr>
+<tr><th><span class="tag">Check</span></th><td>It might fit, but something is missing, usually the hours. The card says what to ask.</td></tr>
+<tr><th><span class="tag f-no">No</span></th><td>It breaks a rule.</td></tr>
+</tbody></table></div>
+<p>Each card also gives the reason for its score and one next step. The job seeker can change any score they disagree with.</p>
+</section>
+
+<section>
+<h2>What happens each day</h2>
+<ol>
+<li><b>Early morning:</b> Claude copies yesterday's changes into the sheet, searches the job sites and adds the few jobs worth a look.</li>
+<li><b>Then the brief:</b> Claude writes a short note for the top of the board that says what to apply to first, what's closing soon and what it skipped.</li>
+<li><b>During the day:</b> the job seeker marks jobs as applied or declined and adds notes. The board shows each change right away.</li>
+</ol>
+<p>The page can read the sheet but not write to it, which is why changes wait in the database. Any of them can be undone until Claude copies them over.</p>
+</section>
+
+<section>
+<h2>If something breaks</h2>
+<ul>
+<li><b>The sheet won't load.</b> The board shows its last saved copy, with the date.</li>
+<li><b>The database is down.</b> The jobs still show, with a note that saved changes can't be loaded.</li>
+<li><b>A job site blocks the search.</b> The brief says which site wasn't checked.</li>
+</ul>
+</section>
+
+<section>
+<h2>Are the scores right?</h2>
+<p>Nothing measures that yet. The plan is to take jobs the job seeker has scored themselves, have Claude score them again without seeing the answers, and count the matches. A result would read like “7 of 8 match”. That number is made up to show the idea.</p>
+</section>
+
+<section>
+<h2>Where it runs</h2>
+<p>The demo and this page are a free static site on <a class="link" href="https://render.com/docs/static-sites">Render</a>, at <a class="link" href="https://jobboard-render-demo.leeflannery.com">jobboard-render-demo.leeflannery.com</a>. The real board is a private Claude artifact. It could move to Render too, though this isn't built:</p>
+<div class="scroll"><table>
+<thead><tr><th>Part</th><th>On Render</th></tr></thead>
+<tbody>
+<tr><th>Web page</th><td>Web service</td></tr>
+<tr><th>Saved changes</th><td>Render Postgres</td></tr>
+<tr><th>Claude's morning work</th><td><a class="link" href="https://render.com/docs/cronjobs">Cron job</a> that calls Claude</td></tr>
+<tr><th>Google Sheet</th><td>Stays in Google Sheets, so the job seeker keeps their data</td></tr>
+</tbody></table></div>
+</section>
+</main>
+</body>
+</html>
